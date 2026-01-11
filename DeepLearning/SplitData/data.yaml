@@ -1,0 +1,7 @@
+names:
+- Real
+- Fake
+nc: 2
+test: C:\Users\SAYAN SARKAR\PycharmProjects\Hybrid FSD (DL + LD)\DeepLearning\SplitData\test\images
+train: C:\Users\SAYAN SARKAR\PycharmProjects\Hybrid FSD (DL + LD)\DeepLearning\SplitData\train\images
+val: C:\Users\SAYAN SARKAR\PycharmProjects\Hybrid FSD (DL + LD)\DeepLearning\SplitData\val\images
